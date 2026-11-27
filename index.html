@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fahad Hassan – Web Developer</title>
+  <meta name="description" content="Portfolio of Fahad Hassan, a web developer building secure, useful web apps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="logo" href="#top">FH</a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <h1>Fahad Hassan</h1>
+        <p class="lede">I build web apps that are simple to use and hard to break. Right now I'm learning full-stack development and web security.</p>
+        <p class="links">
+          <a class="button" href="#projects">See my projects</a>
+          <a class="button button-quiet" href="https://github.com/fahalo2007-oss">GitHub profile</a>
+        </p>
+      </div>
+
+      <figure class="game" aria-labelledby="game-caption">
+        <div class="game-frame">
+          <canvas id="snake" width="320" height="320" aria-label="Snake game board"></canvas>
+          <button id="game-start" class="game-overlay">Play snake</button>
+        </div>
+        <div class="game-bar">
+          <span>Score <strong id="game-score">0</strong></span>
+          <span>Best <strong id="game-best">0</strong></span>
+        </div>
+        <div class="pad" aria-label="Direction controls">
+          <button data-dir="up" aria-label="Up">▲</button>
+          <button data-dir="left" aria-label="Left">◀</button>
+          <button data-dir="down" aria-label="Down">▼</button>
+          <button data-dir="right" aria-label="Right">▶</button>
+        </div>
+        <figcaption id="game-caption">I first wrote this game in Python. This version runs in JavaScript on a canvas. Use the arrow keys or WASD.</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <img src="images/snake_gameplay.png" alt="Snake game in progress, with the snake moving toward food" width="400" height="300" loading="lazy">
+        <div>
+          <h3>Snake game</h3>
+          <p>A classic snake game. I built it first in Python, then rewrote it for the browser with HTML Canvas and JavaScript. That's the version at the top of this page.</p>
+          <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Python</li></ul>
+          <!-- EDIT: link to the repo -->
+          <p><a href="https://github.com/fahalo2007-oss/snake">View code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-placeholder" aria-hidden="true">
+          <pre>Name      Avg   Grade
+Maya      94.0  A
+Omar      81.5  B
+Lena      72.3  C</pre>
+        </div>
+        <div>
+          <h3>Student grade tracker</h3>
+          <p>A Python program that lets a teacher add students and scores, see averages and letter grades, and save everything to a file. It handles bad input, like letters or scores over 100, without crashing.</p>
+          <ul class="tags"><li>Python</li><li>File storage</li><li>Error handling</li></ul>
+          <!-- EDIT: link to the repo -->
+          <p><a href="https://github.com/fahalo2007-oss/grade-tracker">View code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project project-next">
+        <div>
+          <h3>Coming next: password strength checker</h3>
+          <p>A web tool that rates a password and checks whether it has appeared in known data breaches, without ever sending the full password anywhere.</p>
+          <ul class="tags"><li>JavaScript</li><li>Web security</li><li>APIs</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="wrap section about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <!-- EDIT: write this in your own words -->
+        <p>I started programming with Python, building tools for problems I could see around me, like how long teachers spend working out grades. Now I'm moving into web development, with a focus on building things securely from the start.</p>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, JavaScript, HTML, CSS</dd></div>
+          <div><dt>Learning now</dt><dd>Node.js, React, web security basics</dd></div>
+          <div><dt>Tools</dt><dd>Git, GitHub, VS Code</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is by email.</p>
+      <p><a class="button" href="mailto:fahalo2007@gmail.com">Email me</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Built by hand with HTML, CSS and JavaScript. <a href="https://github.com/fahalo2007-oss/portfolio">Source code</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
